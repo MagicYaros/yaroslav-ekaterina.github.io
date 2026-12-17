@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<!-- ============================================================
+     ✏️ ЗАПОЛНИТЕ РУКАМИ: эти теги читают WhatsApp / Telegram / Instagram
+     для превью ссылки. JavaScript они не видят, поэтому правьте здесь.
+     ============================================================ -->
+<title>Ярослав и Екатерина — приглашение на свадьбу</title>
+<meta name="claude:search" content="Свадебное приглашение-сайт: гадание на ромашке, письмо гостям, программа дня, места проведения и анкета гостя. Светлый ботанический стиль с ромашками и лимонами, рукописные надписи.">
+<meta name="description" content="Приглашаем вас на нашу свадьбу. Программа дня, места проведения и анкета гостя.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ярослав и Екатерина · 21.08.2027">
+<meta property="og:description" content="Приглашаем вас на нашу свадьбу 💛 Ответьте, пожалуйста, на анкету">
+<meta property="og:image" content="https://ВАШ-ДОМЕН/og-image.jpg"><!-- картинка 1200×630, абсолютная ссылка -->
+<meta property="og:url" content="https://ВАШ-ДОМЕН/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFCF3">
+<meta name="robots" content="noindex, nofollow"><!-- приглашение не нужно в поисковиках -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='%23fff' stroke='%23d9d2bf' stroke-width='1'%3E%3Cellipse cx='32' cy='13' rx='7' ry='13'/%3E%3Cellipse cx='32' cy='51' rx='7' ry='13'/%3E%3Cellipse cx='13' cy='32' rx='13' ry='7'/%3E%3Cellipse cx='51' cy='32' rx='13' ry='7'/%3E%3Cellipse cx='18.5' cy='18.5' rx='7' ry='13' transform='rotate(-45 18.5 18.5)'/%3E%3Cellipse cx='45.5' cy='45.5' rx='7' ry='13' transform='rotate(-45 45.5 45.5)'/%3E%3Cellipse cx='45.5' cy='18.5' rx='7' ry='13' transform='rotate(45 45.5 18.5)'/%3E%3Cellipse cx='18.5' cy='45.5' rx='7' ry='13' transform='rotate(45 18.5 45.5)'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='10' fill='%23E9BE3E'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><!-- для браузеров без SVG-иконок -->
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><!-- iPhone: вкладки и экран «Домой» -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Caveat:wght@500;600&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ================================================================
+   ДИЗАЙН-ТОКЕНЫ — палитру можно поменять здесь целиком
+   ================================================================ */
+:root{
+  --paper:#FFFCF3;      /* фон */
+  --paper-2:#F6EFD9;    /* фон чередующихся секций */
+  --milk:#FFFFFF;       /* карточки */
+  --ink:#2C3A22;        /* основной текст, глубокий оливковый */
+  --ink-soft:#4E5B41;
+  --sage:#7F9A63;
+  --sage-ink:#56703D;   /* шалфей потемнее для мелких подписей, контраст ≥4.5:1 */
+  --sage-line:rgba(127,154,99,.3);
+  --wood:#7A6A4F;
+  --lemon:#F2B705;
+  --lemon-soft:#FFF0BC;
+
+  --f-display:"Playfair Display", Georgia, "Times New Roman", serif;
+  --f-script:"Caveat", "Segoe Script", cursive;
+  --f-body:"Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --radius:22px;
+  --shadow:0 1px 2px rgba(44,58,34,.05), 0 14px 40px -18px rgba(44,58,34,.28);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --wrap:1080px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden;overflow-x:clip}
+body{
+  margin:0;font-family:var(--f-body);font-size:16px;line-height:1.65;
+  color:var(--ink);background:var(--paper);overflow-x:hidden;overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+}
+/* лёгкая бумажная фактура */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .37 0 0 0 0 .3 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main,header,footer{position:relative;z-index:1}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:rgba(242,183,5,.4)}
+:focus-visible{outline:2px solid var(--lemon);outline-offset:3px;border-radius:6px}
+
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.narrow{max-width:720px}
+.center{text-align:center}
+.hidden{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Типографика ---------- */
+.eyebrow{
+  font-size:11px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--sage-ink);
+  display:inline-flex;align-items:center;gap:12px;
+}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+.script{font-family:var(--f-script);font-weight:500;color:var(--sage);line-height:1.1}
+.h-display{font-family:var(--f-display);font-weight:500;line-height:1.02;letter-spacing:-.01em;margin:0}
+.h-section{font-family:var(--f-display);font-weight:500;font-size:clamp(40px,7vw,64px);line-height:1;margin:6px 0 0}
+.lead{font-family:var(--f-display);font-size:clamp(21px,2.6vw,25px);line-height:1.5;color:var(--ink)}
+.muted{color:var(--wood)}
+.small{font-size:14px}
+
+.section{padding:clamp(80px,12vw,130px) 0}
+.section--tint{background:linear-gradient(180deg,transparent,var(--paper-2) 12%,var(--paper-2) 88%,transparent)}
+.section-head{text-align:center;margin-bottom:clamp(40px,6vw,64px)}
+.section-head .script{font-size:clamp(28px,4vw,36px);display:block;margin-top:14px}
+
+/* орнамент-разделитель */
+.divider{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--sage);margin:28px auto}
+.divider::before,.divider::after{content:"";height:1px;width:min(90px,22vw);background:linear-gradient(90deg,transparent,var(--sage-line),var(--sage))}
+.divider::after{transform:scaleX(-1)}
+.divider svg{width:30px;height:30px}
+
+/* ---------- Кнопки ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font:600 12px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;
+  padding:17px 28px;border-radius:999px;border:1px solid var(--ink);cursor:pointer;
+  transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease);
+}
+.btn--solid{background:var(--ink);color:var(--milk);box-shadow:0 10px 24px -12px rgba(44,58,34,.6)}
+.btn--solid:hover{background:#1E2817;transform:translateY(-2px)}
+.btn--ghost{background:transparent;color:var(--ink);border-color:rgba(44,58,34,.35)}
+.btn--ghost:hover{background:var(--ink);color:var(--milk)}
+.btn--sm{padding:12px 18px;font-size:11px;letter-spacing:.12em}
+.btn svg{width:16px;height:16px;flex:none}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+/* ---------- Навигация ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:14px 0;transition:background .35s,box-shadow .35s,padding .35s}
+.nav.is-scrolled{background:rgba(255,252,243,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--sage-line);padding:9px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.monogram{font-family:var(--f-script);font-size:28px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.nav-links a{text-decoration:none;opacity:.8;transition:opacity .2s}
+.nav-links a:hover{opacity:1}
+.nav-links .btn{opacity:1}
+@media (max-width:760px){.nav-links{display:none}}
+
+/* ---------- Экран 1: ромашка ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;padding:96px 0 56px;overflow:hidden;position:relative}
+.hero .wrap{width:100%}
+.hero-kicker{margin-bottom:18px}
+.hero-motto{font-size:clamp(34px,6vw,46px);margin:0 0 12px}
+.hero-motto:empty{display:none}
+.hero h1{font-size:clamp(44px,8vw,78px)}
+.hero h1 em{font-style:italic;color:var(--sage)}
+.hero-sub{max-width:460px;margin:16px auto 0;color:var(--wood);font-size:15px}
+
+.daisy-stage{position:relative;max-width:440px;margin:22px auto 0}
+.daisy-status{min-height:56px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;font-family:var(--f-display);font-size:clamp(28px,4.5vw,36px);font-weight:500}
+.daisy-status .loves{color:var(--ink)}
+.daisy-status .not{color:var(--wood);font-style:italic}
+.daisy-status .final{font-family:var(--f-script);font-size:clamp(44px,7vw,56px);color:var(--ink)}
+.petal-counter{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage-ink);font-weight:600;margin:0}
+#daisy-svg{width:min(340px,84vw);height:auto;aspect-ratio:360/400;margin:0 auto 6px;display:block;overflow:visible;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.daisy-petal{cursor:pointer;transform-origin:180px 180px;transform-box:view-box;outline:none}
+.daisy-petal .pbody{transition:filter .25s}
+.daisy-petal:hover .pbody,.daisy-petal:focus-visible .pbody{filter:brightness(1.04) drop-shadow(0 0 5px rgba(242,183,5,.55))}
+.daisy-petal.plucked{pointer-events:none}
+.daisy-petal.hint .pbody{animation:wiggle 2.8s ease-in-out 1.4s infinite}
+@keyframes wiggle{0%,80%,100%{transform:none}85%{transform:translateY(-6px)}90%{transform:none}95%{transform:translateY(-3px)}}
+#daisy-svg.done .daisy-petal{cursor:default}
+#daisy-svg.done #flower{animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 6px rgba(242,183,5,.35))}50%{filter:drop-shadow(0 0 18px rgba(242,183,5,.7))}}
+
+.daisy-result{margin:8px auto 0;max-width:460px;animation:rise .8s var(--ease) both}
+.daisy-result p{margin:0 0 18px;font-family:var(--f-display);font-size:21px;color:var(--wood)}
+.daisy-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+.skip-link{display:inline-block;margin-top:26px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--wood);text-decoration:none;border-bottom:1px solid var(--sage-line);padding-bottom:4px}
+.skip-link:hover{color:var(--ink)}
+
+#confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.confetti{position:absolute;font-size:22px;animation:float 2.6s ease-out forwards}
+@keyframes float{0%{opacity:1;transform:translate(0,0) rotate(0) scale(.8)}100%{opacity:0;transform:translate(var(--dx),-220px) rotate(var(--rot)) scale(1.2)}}
+
+/* ботанические ветки: только нижние углы, подальше от монограммы и заголовков */
+.botanic{position:absolute;bottom:-18px;width:clamp(150px,24vw,300px);pointer-events:none;user-select:none;filter:drop-shadow(0 12px 16px rgba(44,58,34,.12));z-index:0}
+.botanic--bl{left:-26px}
+.botanic--br{right:-26px;transform:scaleX(-1)}
+.hero .wrap{position:relative;z-index:1}
+@media (max-width:600px){.botanic{width:132px;opacity:.75;bottom:-10px}.botanic--bl{left:-34px}.botanic--br{right:-34px}}
+
+/* ---------- Приглашение ---------- */
+.invite-names{font-size:clamp(52px,10vw,104px)}
+.invite-names .amp{font-family:var(--f-script);color:var(--lemon);font-size:.7em;display:inline-block;margin:0 .12em;transform:translateY(-.06em)}
+.invite-date{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px;font-family:var(--f-display);color:var(--wood)}
+.invite-date .d-side{font-size:13px;font-family:var(--f-body);letter-spacing:.24em;text-transform:uppercase;padding:8px 0;border-top:1px solid var(--sage-line);border-bottom:1px solid var(--sage-line);min-width:96px}
+.invite-date .d-main{font-size:clamp(48px,8vw,68px);line-height:1;color:var(--ink);font-weight:500}
+@media (max-width:440px){.invite-date{gap:10px}.invite-date .d-side{min-width:0;flex:1 1 0;font-size:11px;letter-spacing:.14em;text-align:center}.invite-date .d-main{font-size:clamp(34px,11vw,48px);flex:none}}
+
+.invite-grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:center;margin-top:clamp(48px,7vw,80px)}
+@media (min-width:860px){.invite-grid{grid-template-columns:.9fr 1.1fr;gap:72px}}
+.arch{position:relative;max-width:360px;margin:0 auto;width:100%}
+.arch::before{content:"";position:absolute;inset:-12px;border:1px solid var(--sage);border-radius:999px 999px 14px 14px;opacity:.55}
+.arch-img{aspect-ratio:4/5.2;border-radius:999px 999px 10px 10px;overflow:hidden;background:var(--paper-2);box-shadow:var(--shadow)}
+.arch-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.arch-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--sage-ink);font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-align:center;padding:20px;background:radial-gradient(circle at 50% 35%,var(--milk),var(--paper-2))}
+.arch-placeholder svg{width:56px;height:56px;opacity:.7}
+
+.arch-flowers{position:absolute;pointer-events:none;overflow:visible;filter:drop-shadow(0 8px 12px rgba(44,58,34,.16))}
+.arch-flowers--bl{width:210px;left:-60px;bottom:-44px}
+.arch-flowers--tr{width:120px;right:-42px;top:20%;transform:rotate(18deg)}
+@media (max-width:440px){.arch-flowers--bl{width:176px;left:-30px;bottom:-40px}.arch-flowers--tr{width:96px;right:-24px}}
+.arch-lemon{position:absolute;width:96px;bottom:-26px;right:-26px;transform:rotate(-14deg);filter:drop-shadow(0 10px 14px rgba(44,58,34,.18))}
+
+.letter p{margin:0 0 18px}
+.letter .sign{white-space:pre-line;font-family:var(--f-script);font-size:clamp(30px,4vw,38px);color:var(--sage);margin-top:28px;line-height:1.2}
+
+/* ---------- Таймер ---------- */
+.countdown-card{margin-top:clamp(60px,9vw,100px);text-align:center}
+.countdown{display:flex;justify-content:center;align-items:flex-start;gap:clamp(6px,2.4vw,28px);margin:22px 0 30px}
+.cd-cell{min-width:clamp(64px,17vw,120px)}
+.cd-num{font-family:var(--f-display);font-size:clamp(46px,10vw,88px);line-height:1;font-weight:500;font-variant-numeric:tabular-nums}
+.cd-lbl{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--wood);margin-top:8px}
+.cd-sep{font-family:var(--f-display);font-size:clamp(36px,7vw,64px);line-height:1.1;color:var(--sage);opacity:.5}
+@media (max-width:400px){.cd-cell{min-width:0;flex:1 1 0}.cd-num{font-size:clamp(34px,11vw,46px)}.cd-lbl{font-size:11px;letter-spacing:.08em}.cd-sep{font-size:28px}}
+.cd-done{font-family:var(--f-script);font-size:clamp(34px,5vw,48px);color:var(--ink);margin:22px 0 30px}
+.cal-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+
+/* ---------- Программа ---------- */
+.timeline{list-style:none;margin:0 auto;padding:0;max-width:660px;position:relative}
+.timeline::before{content:"";position:absolute;left:126px;top:24px;bottom:24px;width:1px;background:linear-gradient(var(--sage-line),var(--sage),var(--sage-line))}
+.tl-item{display:grid;grid-template-columns:92px 68px 1fr;align-items:start;padding:20px 0}
+.tl-time{font-family:var(--f-display);font-size:32px;line-height:1;text-align:right;font-weight:500;padding-top:8px;font-variant-numeric:lining-nums}
+.tl-dot{width:44px;height:44px;border-radius:50%;background:var(--lemon);border:4px solid var(--paper-2);box-shadow:0 0 0 1px var(--sage);color:var(--ink);padding:5px;justify-self:center;position:relative;z-index:1}
+.tl-dot svg{display:block;width:100%;height:100%}
+.tl-dot:empty{width:17px;height:17px;padding:0;margin-top:13px;border-width:3px}
+.tl-body{padding-top:3px}
+.tl-body h3{font-family:var(--f-display);font-size:30px;font-weight:500;margin:0;line-height:1.15}
+.tl-body p{margin:8px 0 0;color:var(--ink-soft);font-size:17px;line-height:1.55}
+@media (max-width:520px){
+  .timeline::before{left:20px;top:22px;bottom:22px}
+  .tl-item{grid-template-columns:40px 1fr;grid-template-areas:"dot time" "dot body";column-gap:16px;row-gap:6px;padding:18px 0}
+  .tl-dot{grid-area:dot;width:40px;height:40px;padding:4px;justify-self:start}
+  .tl-dot:empty{margin:11px 0 0 11px}
+  .tl-time{grid-area:time;text-align:left;font-size:22px;color:var(--sage-ink);padding-top:9px}
+  .tl-body{grid-area:body;padding-top:0}
+  .tl-body h3{font-size:28px}
+  .tl-body p{font-size:16px;margin-top:6px}
+}
+
+/* ---------- Локации ---------- */
+.cards{display:grid;gap:22px;grid-template-columns:1fr}
+@media (min-width:820px){.cards{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--milk);border:1px solid var(--sage-line);border-radius:var(--radius);padding:clamp(26px,4vw,38px);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.loc-num{position:absolute;top:-6px;right:18px;font-family:var(--f-display);font-size:clamp(80px,12vw,110px);line-height:1;color:var(--sage);opacity:.12;font-style:italic;pointer-events:none}
+.loc-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-ink);margin-bottom:12px}
+.card h3{position:relative;font-family:var(--f-display);font-size:34px;font-weight:500;margin:0 0 6px;line-height:1.1}
+.loc-addr{display:flex;gap:10px;align-items:flex-start;margin:16px 0 0;color:var(--ink-soft);font-size:15px}
+.loc-addr svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--sage)}
+.loc-note{margin:10px 0 0;color:var(--wood);font-size:14px}
+.loc-maps{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.loc-maps-empty{margin-top:22px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sage-ink)}
+
+/* ---------- Анкета ---------- */
+.form{background:var(--milk);border:1px solid var(--sage-line);border-radius:28px;padding:clamp(26px,5vw,48px);box-shadow:var(--shadow);display:grid;gap:28px}
+.field-label{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.input,.textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--sage-line);border-radius:14px;padding:14px 16px;transition:border-color .2s,box-shadow .2s}
+.textarea{min-height:96px;resize:vertical}
+.input::placeholder,.textarea::placeholder{color:rgba(107,94,78,.55)}
+.input:focus,.textarea:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 4px rgba(127,154,99,.18)}
+.choices{display:grid;gap:10px;grid-template-columns:1fr}
+@media (min-width:560px){.choices--2{grid-template-columns:1fr 1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.choice{position:relative;display:block;cursor:pointer}
+.choice input{position:absolute;opacity:0;pointer-events:none}
+.choice span{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--sage-line);border-radius:14px;font-size:15px;background:var(--paper);transition:all .2s}
+.choice span::before{content:"";width:18px;height:18px;border-radius:50%;border:1.5px solid var(--sage);flex:none;transition:all .2s;background:var(--milk)}
+.choice input:checked+span{border-color:var(--ink);background:var(--lemon-soft)}
+.choice input:checked+span::before{background:var(--ink);box-shadow:inset 0 0 0 3px var(--milk);border-color:var(--ink)}
+.choice input:focus-visible+span{outline:2px solid var(--lemon);outline-offset:2px}
+.chips .choice span{padding:10px 16px;border-radius:999px;font-size:14px}
+.chips .choice span::before{border-radius:5px;width:15px;height:15px}
+.chips .choice input:checked+span::before{background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;box-shadow:none}
+.reveal-field{animation:rise .45s var(--ease) both;margin-top:12px}
+.guests{display:grid;gap:14px;margin-top:12px}
+.guests-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 10px 10px 16px;border:1px solid var(--sage-line);border-radius:14px;background:var(--paper)}
+.guests-row label{font-size:15px}
+.stepper{display:inline-flex;align-items:center;gap:4px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:1px solid var(--sage-line);background:var(--milk);color:var(--ink);font:500 22px/1 var(--f-body);cursor:pointer;touch-action:manipulation;transition:background .2s,border-color .2s}
+.stepper button:hover{border-color:var(--sage)}
+.stepper button:disabled{opacity:.35;cursor:default}
+.stepper input{width:44px;text-align:center;font:600 18px/1 var(--f-body);color:var(--ink);background:transparent;border:0;padding:0;-moz-appearance:textfield;appearance:textfield}
+.stepper input::-webkit-inner-spin-button,.stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.guests .field-label{margin:4px 0 0}
+.hp{position:absolute;left:-9999px}
+.form-note{font-size:13px;color:var(--wood);text-align:center;margin:0}
+.thanks{text-align:center;background:var(--milk);border:1px solid var(--sage-line);border-radius:28px;padding:clamp(36px,6vw,60px) 28px;box-shadow:var(--shadow);animation:rise .7s var(--ease) both}
+.thanks{scroll-margin-top:80px;background:none;border:0;box-shadow:none;padding-top:0}
+.thanks .script{font-size:44px;color:var(--ink)}
+.thanks p{color:var(--wood);margin:12px auto 24px;max-width:420px}
+.rsvp-deadline{white-space:nowrap;color:var(--ink);font-weight:600}
+
+
+/* ---------- Футер ---------- */
+.footer{padding:70px 0 110px;text-align:center}
+.footer .script{font-size:46px;color:var(--ink)}
+.footer p{margin:6px 0 0;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--sage-ink)}
+
+/* ---------- Финал: мультяшная пара на месте анкеты после ответа ---------- */
+.finale-couple{position:relative;width:min(340px,100%);margin:-6px auto 10px;overflow:hidden;padding-top:24px}
+.finale-couple .fc-sad,.finale-couple .fc-cap-sad{display:none}
+.finale-couple.is-sad .fc-happy,.finale-couple.is-sad .fc-cap-happy,.finale-couple.is-sad .fc-petals{display:none}
+.finale-couple.is-sad .fc-sad,.finale-couple.is-sad .fc-cap-sad{display:block}
+.finale-couple img{display:block;width:92%;margin:0 auto;height:auto;transform-origin:50% 100%;animation:fc-sway 4.5s ease-in-out infinite}
+/* танец: белый фон ролика растворяется в фоне секции (multiply на подложке того же цвета) */
+.finale-couple{background:var(--paper-2);isolation:isolate}
+.finale-couple video{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.finale-couple .fc-caption{font-family:var(--f-script);font-size:clamp(36px,6vw,46px);color:var(--sage);margin-top:-4px}
+.fc-petals{position:absolute;inset:0;pointer-events:none;z-index:1}
+.fc-petals span{position:absolute;top:-24px;width:18px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='%23fff' stroke='%23E4DCCB' stroke-width='.6'%3E%3Cellipse cx='10' cy='4.5' rx='2.6' ry='4.2'/%3E%3Cellipse cx='10' cy='15.5' rx='2.6' ry='4.2'/%3E%3Cellipse cx='4.5' cy='10' rx='4.2' ry='2.6'/%3E%3Cellipse cx='15.5' cy='10' rx='4.2' ry='2.6'/%3E%3C/g%3E%3Ccircle cx='10' cy='10' r='2.8' fill='%23E9BE3E'/%3E%3C/svg%3E") center/contain no-repeat;opacity:0;animation:fc-fall 9s linear infinite}
+.fc-petals span:nth-child(1){left:6%;animation-delay:0s}
+.fc-petals span:nth-child(2){left:22%;animation-delay:3.2s;transform:scale(.7)}
+.fc-petals span:nth-child(3){left:40%;animation-delay:6.1s}
+.fc-petals span:nth-child(4){left:58%;animation-delay:1.6s;width:13px;height:13px}
+.fc-petals span:nth-child(5){left:76%;animation-delay:4.7s}
+.fc-petals span:nth-child(6){left:90%;animation-delay:7.4s;width:13px;height:13px}
+@keyframes fc-sway{0%,100%{transform:rotate(-.5deg) translateY(0)}50%{transform:rotate(.5deg) translateY(-3px)}}
+@keyframes fc-fall{0%{opacity:0;transform:translate(0,0) rotate(0)}10%{opacity:.95}85%{opacity:.9}100%{opacity:0;transform:translate(26px,440px) rotate(320deg)}}
+
+/* ---------- Фигурки по пути: жених с конвертом, невеста с часиками ---------- */
+/* единая высота всех фигурок (ориентир — невеста у таймера) */
+:root{--pose-h:clamp(230px,62vw,270px)}
+@media (min-width:860px){:root{--pose-h:290px}}
+@media (min-width:1180px){:root{--pose-h:320px}}
+.pose{display:block;height:var(--pose-h);width:auto;max-width:none;flex:none;pointer-events:none;user-select:none}
+.sign-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:4px 18px;margin-top:28px}
+.sign-row .sign{order:-1;flex:1 0 100%;margin:0 0 14px}
+@media (min-width:860px){.sign-row{flex-wrap:nowrap;justify-content:space-between;gap:12px}.sign-row .sign{order:0;flex:1 1 auto;text-align:left;margin:0 0 34px}}
+.pose--bride-env.reveal{transform:translateX(-36px)}
+.pose--bride{margin:0 auto 8px}
+.countdown-card{position:relative}
+@media (min-width:1180px){.pose--bride{position:absolute;left:-30px;bottom:0;margin:0}}
+.pose.reveal{transform:translateX(36px)}
+.pose--bride.reveal{transform:translateX(-36px)}
+.has-pose{position:relative}
+.pose--side{margin:0 auto 12px}
+@media (min-width:1000px){.pose--side{position:absolute;bottom:-40px;margin:0}.pose--left{left:0}.pose--right{right:-90px}}
+.pose--left.reveal{transform:translateX(-36px)}
+.pose.reveal.in{transform:none}
+.pose.in{animation:pose-bob 4s ease-in-out 1.2s infinite}
+@keyframes pose-bob{50%{translate:0 -4px}}
+
+/* плавающая кнопка анкеты (мобильные) */
+.fab{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translate(-50%,140%);transition:transform .45s var(--ease);box-shadow:0 14px 30px -10px rgba(44,58,34,.55)}
+.fab.show{transform:translate(-50%,0)}
+@media (min-width:761px){.fab{display:none}}
+
+/* появление при скролле */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ======================= НАВИГАЦИЯ ======================= -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="monogram" data-bind="monogram">Я &amp; Е</a>
+    <nav class="nav-links" aria-label="Разделы">
+      <a href="#invitation">Приглашение</a>
+      <a href="#program">Программа</a>
+      <a href="#locations">Локации</a>
+      <a href="#rsvp" class="btn btn--ghost btn--sm">Анкета</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ======================= ЭКРАН 1: РОМАШКА ======================= -->
+<section class="hero" id="daisy">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4E7050"/><stop offset=".6" stop-color="#6F9469"/><stop offset="1" stop-color="#8DB083"/></linearGradient>
+      <linearGradient id="leaf2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3E5E41"/><stop offset="1" stop-color="#5F8459"/></linearGradient>
+      <radialGradient id="peel" cx="38%" cy="32%" r="72%"><stop offset="0" stop-color="#FFF4A8"/><stop offset=".5" stop-color="#F0CB4B"/><stop offset="1" stop-color="#C89520"/></radialGradient>
+      <radialGradient id="pulp"><stop offset="0" stop-color="#FFF7B0"/><stop offset=".7" stop-color="#EBC245"/><stop offset="1" stop-color="#DDAA26"/></radialGradient>
+      <path id="lf" d="M0 0C10-10 34-14 62-1 36 12 12 11 0 0Z"/>
+      <symbol id="branch" viewBox="0 0 300 300">
+        <path d="M-6 306C52 246 104 190 170 130S250 52 282 24" stroke="#56764F" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <path d="M118 178C128 190 134 200 138 214" stroke="#56764F" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <g>
+          <use href="#lf" fill="url(#leaf2)" transform="translate(30 272) rotate(-100) scale(1.05)"/>
+          <use href="#lf" fill="url(#leaf)"  transform="translate(46 256) rotate(-8) scale(1.1)"/>
+          <use href="#lf" fill="url(#leaf)"  transform="translate(76 222) rotate(-96) scale(.95)"/>
+          <use href="#lf" fill="url(#leaf2)" transform="translate(96 204) rotate(4) scale(1)"/>
+          <use href="#lf" fill="url(#leaf)"  transform="translate(150 148) rotate(-92) scale(.9)"/>
+          <use href="#lf" fill="url(#leaf2)" transform="translate(170 130) rotate(-2) scale(.95)"/>
+          <use href="#lf" fill="url(#leaf)"  transform="translate(208 94) rotate(-98) scale(.8)"/>
+          <use href="#lf" fill="url(#leaf2)" transform="translate(228 76) rotate(-10) scale(.8)"/>
+          <use href="#lf" fill="url(#leaf)"  transform="translate(262 42) rotate(-70) scale(.62)"/>
+        </g>
+        <g stroke="#E9F0DF" stroke-width=".7" opacity=".55" fill="none">
+          <path d="M30 272l-9-55M46 256l62-7M76 222l-6-56M96 204l60 5M150 148l-2-53M170 130l58-5M208 94l-9-46M228 76l48-13M262 42l20-35"/>
+        </g>
+        <g transform="translate(140 236) rotate(18)">
+          <path d="M-30 0C-30-19-14-24 2-23 16-22 27-14 31-3L37-2 35 3C30 15 16 22 0 22-18 22-30 14-30 0Z" fill="url(#peel)"/>
+          <ellipse cx="-10" cy="-9" rx="11" ry="5" fill="#FFFDF0" opacity=".4"/>
+        </g>
+        <use href="#lf" fill="url(#leaf2)" transform="translate(128 196) rotate(40) scale(.6)"/>
+        <g transform="translate(284 22)">
+          <g fill="#FFFDF7" stroke="#E5DDC8" stroke-width=".6">
+            <ellipse cx="0" cy="-7" rx="4.2" ry="7"/><ellipse cx="0" cy="-7" rx="4.2" ry="7" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7" transform="rotate(288)"/>
+          </g>
+          <circle r="2.6" fill="#E9BE3E"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+  <svg class="botanic botanic--bl" viewBox="0 0 300 300" aria-hidden="true"><use href="#branch"/></svg>
+  <svg class="botanic botanic--br" viewBox="0 0 300 300" aria-hidden="true"><use href="#branch"/></svg>
+
+  <div class="wrap center">
+    <p class="script hero-motto" data-bind="motto">Там, где любовь</p>
+    <h1 class="h-display">Погадаем<br>на <em>ромашке?</em></h1>
+    <p class="hero-sub">Срывайте лепестки и узнайте главный ответ: любят ли друг друга <span data-bind="namesInline">Ярослав и Екатерина</span>?</p>
+
+    <div class="daisy-stage">
+      <div id="confetti" aria-hidden="true"></div>
+      <div class="daisy-status" id="daisy-status" aria-live="polite"><span class="loves">Сорвите первый лепесток…</span></div>
+      <p class="petal-counter" id="petal-counter">Осталось лепестков: 11</p>
+
+      <svg id="daisy-svg" viewBox="0 0 360 400" role="group" aria-label="Интерактивная ромашка">
+        <defs>
+          <linearGradient id="dpf" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C9D39A"/><stop offset=".12" stop-color="#EEF0DA"/><stop offset=".35" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FCFBF6"/></linearGradient>
+          <linearGradient id="dpb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#BCC690"/><stop offset=".15" stop-color="#E8E9DA"/><stop offset=".5" stop-color="#F4F3EC"/><stop offset="1" stop-color="#F0EEE6"/></linearGradient>
+          <linearGradient id="dcrease" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C8496" stop-opacity=".16"/><stop offset=".3" stop-color="#7C8496" stop-opacity="0"/><stop offset=".47" stop-color="#7C8496" stop-opacity=".09"/><stop offset=".53" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".75" stop-color="#7C8496" stop-opacity="0"/><stop offset="1" stop-color="#7C8496" stop-opacity=".12"/></linearGradient>
+          <linearGradient id="dvol" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E6C5A" stop-opacity=".32"/><stop offset=".16" stop-color="#6E6C5A" stop-opacity=".06"/><stop offset=".33" stop-color="#FFFFFF" stop-opacity=".75"/><stop offset=".47" stop-color="#6E6C5A" stop-opacity=".03"/><stop offset=".5" stop-color="#6E6C5A" stop-opacity=".16"/><stop offset=".54" stop-color="#6E6C5A" stop-opacity=".02"/><stop offset=".7" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset=".86" stop-color="#6E6C5A" stop-opacity=".08"/><stop offset="1" stop-color="#6E6C5A" stop-opacity=".34"/></linearGradient>
+          <linearGradient id="dtip" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#5E6B3A" stop-opacity=".22"/><stop offset=".2" stop-color="#5E6B3A" stop-opacity="0"/><stop offset=".86" stop-color="#6E6C5A" stop-opacity="0"/><stop offset="1" stop-color="#6E6C5A" stop-opacity=".16"/></linearGradient>
+          <radialGradient id="ddisc" cx="45%" cy="40%" r="62%"><stop offset="0" stop-color="#F6E27A"/><stop offset=".45" stop-color="#EDBE2C"/><stop offset=".85" stop-color="#D2900F"/><stop offset="1" stop-color="#A86A08"/></radialGradient>
+          <radialGradient id="ddome" cx="42%" cy="34%" r="58%"><stop offset="0" stop-color="#FFFBE0" stop-opacity=".6"/><stop offset=".5" stop-color="#FFFBE0" stop-opacity=".08"/><stop offset="1" stop-color="#5A3A05" stop-opacity=".28"/></radialGradient>
+          <linearGradient id="dstem" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4A6B43"/><stop offset=".45" stop-color="#86A877"/><stop offset="1" stop-color="#46663F"/></linearGradient>
+          <linearGradient id="dleaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86A877"/><stop offset="1" stop-color="#3F613B"/></linearGradient>
+          <path id="dleafp" d="M0 0C8-4 18-10 30-12L33-17 37-12C44-13 50-16 56-17L59-22 63-16C70-16 76-18 82-17L86-21 88-14C95-11 100-8 104-5 96-1 88 2 80 3L83 8 76 6C66 8 56 8 46 8L48 13 41 9C30 9 18 6 0 0Z"/>
+          <filter id="ps" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="2.6" stdDeviation="2.4" flood-color="#2A3B22" flood-opacity=".24"/></filter>
+          <filter id="cs" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#4A320A" flood-opacity=".35"/></filter>
+        </defs>
+        <g filter="url(#ps)">
+          <path d="M180 210C182 254 174 302 168 345S170 392 176 400" stroke="url(#dstem)" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <g transform="translate(174 300) rotate(-155) scale(.78)"><use href="#dleafp" fill="url(#dleaf)"/><path d="M2 0C30-4 60-6 100-5" stroke="#B8D0A8" stroke-width=".8" fill="none" opacity=".7"/></g>
+          <g transform="translate(170 345) rotate(-25) scale(.7)"><use href="#dleafp" fill="url(#dleaf)"/><path d="M2 0C30-4 60-6 100-5" stroke="#B8D0A8" stroke-width=".8" fill="none" opacity=".7"/></g>
+        </g>
+        <g id="flower">
+          <g id="sepals"></g>
+          <g id="petals"></g>
+          <g filter="url(#cs)">
+            <circle cx="180" cy="180" r="31" fill="url(#ddisc)"/>
+            <g id="center-dots"></g>
+            <circle cx="180" cy="180" r="31" fill="url(#ddome)"/>
+          </g>
+        </g>
+      </svg>
+
+      <div class="daisy-result hidden" id="daisy-result">
+        <p>Скоро мы станем семьёй</p>
+        <div class="daisy-actions">
+          <a href="#invitation" class="btn btn--solid">Открыть приглашение
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <button type="button" class="btn btn--ghost" id="daisy-reset">Ещё раз</button>
+        </div>
+      </div>
+    </div>
+
+    <a href="#invitation" class="skip-link">Сразу к приглашению ↓</a>
+  </div>
+</section>
+
+<!-- ======================= ПРИГЛАШЕНИЕ ======================= -->
+<section class="section" id="invitation">
+  <div class="wrap center">
+    <div class="eyebrow reveal">Приглашение на свадьбу</div>
+    <h2 class="h-display invite-names reveal" data-bind-html="namesDisplay" style="margin-top:22px">Ярослав <span class="amp">&amp;</span> Екатерина</h2>
+    <div class="invite-date reveal">
+      <span class="d-side" data-bind="weekday">суббота</span>
+      <span class="d-main" data-bind="dateNumeric">21.08.27</span>
+      <span class="d-side" data-bind="timeStart">14:30</span>
+    </div>
+
+    <div class="invite-grid">
+      <div class="arch reveal">
+        <div class="arch-img" id="photo-slot"></div>
+        <svg class="arch-flowers arch-flowers--bl" viewBox="0 0 150 130" aria-hidden="true"><defs><radialGradient id="dz-core" cx=".4" cy=".35"><stop offset="0" stop-color="#FFE27A"/><stop offset=".75" stop-color="#F2B705"/><stop offset="1" stop-color="#D99A00"/></radialGradient></defs><g stroke="#6E8A54" stroke-width="2" fill="none" stroke-linecap="round"><path d="M52 70C56 92 60 108 70 126"/><path d="M98 54C92 80 84 104 72 126"/><path d="M24 98C40 108 54 116 70 126"/></g><g transform="translate(60 104) rotate(-130)"><path d="M0 0C8-10 22-12 34-6C24 2 10 6 0 0Z" fill="#7F9A63"/></g><g transform="translate(84 100) rotate(-40)"><path d="M0 0C8-10 22-12 34-6C24 2 10 6 0 0Z" fill="#7F9A63"/></g><g transform="translate(44 112) rotate(-170) scale(.8)"><path d="M0 0C8-10 22-12 34-6C24 2 10 6 0 0Z" fill="#7F9A63"/></g><g transform="translate(56 62) rotate(8)"><g fill="#FFFDF5" stroke="#E9E1C8" stroke-width=".8"><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(0.0)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(22.5)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(45.0)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(67.5)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(90.0)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(112.5)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(135.0)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(157.5)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(180.0)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(202.5)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(225.0)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(247.5)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(270.0)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(292.5)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(315.0)"/><ellipse cx="0" cy="-24.4" rx="7.1" ry="19.3" transform="rotate(337.5)"/></g><circle r="11.3" fill="url(#dz-core)"/></g><g transform="translate(112 48) rotate(-12)"><g fill="#FFFDF5" stroke="#E9E1C8" stroke-width=".8"><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(0.0)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(25.7)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(51.4)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(77.1)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(102.9)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(128.6)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(154.3)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(180.0)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(205.7)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(231.4)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(257.1)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(282.9)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(308.6)"/><ellipse cx="0" cy="-18.6" rx="5.4" ry="14.7" transform="rotate(334.3)"/></g><circle r="8.6" fill="url(#dz-core)"/></g><g transform="translate(22 102) rotate(20)"><g fill="#FFFDF5" stroke="#E9E1C8" stroke-width=".8"><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(0.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(30.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(60.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(90.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(120.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(150.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(180.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(210.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(240.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(270.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(300.0)"/><ellipse cx="0" cy="-12.8" rx="3.7" ry="10.1" transform="rotate(330.0)"/></g><circle r="5.9" fill="url(#dz-core)"/></g><circle cx="136" cy="94" r="4" fill="#FFFDF5" stroke="#E9E1C8"/><circle cx="136" cy="94" r="1.6" fill="#F2B705"/></svg>
+        <svg class="arch-flowers arch-flowers--tr" viewBox="0 0 92 92" aria-hidden="true"><path d="M46 50C50 66 58 78 70 88" stroke="#6E8A54" stroke-width="2" fill="none" stroke-linecap="round"/><g transform="translate(56 72) rotate(-30) scale(.7)"><path d="M0 0C8-10 22-12 34-6C24 2 10 6 0 0Z" fill="#7F9A63"/></g><g transform="translate(46 42) rotate(10)"><g fill="#FFFDF5" stroke="#E9E1C8" stroke-width=".8"><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(0.0)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(25.7)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(51.4)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(77.1)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(102.9)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(128.6)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(154.3)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(180.0)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(205.7)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(231.4)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(257.1)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(282.9)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(308.6)"/><ellipse cx="0" cy="-19.7" rx="5.8" ry="15.6" transform="rotate(334.3)"/></g><circle r="9.2" fill="url(#dz-core)"/></g></svg>
+        <svg class="arch-lemon" viewBox="-42 -42 84 84" aria-hidden="true">
+          <circle r="40" fill="#E0B22B"/><circle r="35" fill="#FFFDF2"/><circle r="31" fill="url(#pulp)"/>
+          <g stroke="#FFFDF2" stroke-width="2.4"><path d="M0-32V32M-32 0H32M-22.6-22.6 22.6 22.6M22.6-22.6-22.6 22.6"/></g>
+          <circle r="4.5" fill="#FFFDF2"/>
+        </svg>
+      </div>
+      <div class="letter reveal" style="text-align:left">
+        <p class="script" style="font-size:34px;margin-bottom:14px" data-bind="greeting">Дорогие родные и друзья!</p>
+        <div class="lead" id="letter-body"></div>
+        <div class="sign-row">
+          <div class="sign" data-bind="signature">С любовью, Ярослав и Екатерина</div>
+          <img class="pose pose--env pose--groom reveal" src="pose-groom.webp" width="420" height="1236" alt="Ярослав протягивает конверт с приглашением" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+      </div>
+    </div>
+
+    <div class="countdown-card reveal">
+      <div class="divider"><svg viewBox="0 0 30 30" fill="none"><path d="M15 26C15 18 12 10 4 6c1 8 5 14 11 20Zm0 0c0-8 3-16 11-20-1 8-5 14-11 20Z" fill="currentColor" opacity=".7"/></svg></div>
+      <img class="pose pose--bride reveal" src="pose-bride.webp" width="420" height="856" alt="Екатерина нетерпеливо смотрит на часики" loading="lazy" decoding="async" onerror="this.remove()">
+      <div class="eyebrow">До встречи осталось</div>
+      <div class="countdown" id="countdown" aria-live="off">
+        <div class="cd-cell"><div class="cd-num" id="cd-d">00</div><div class="cd-lbl" id="cd-dl">дней</div></div>
+        <div class="cd-sep">·</div>
+        <div class="cd-cell"><div class="cd-num" id="cd-h">00</div><div class="cd-lbl" id="cd-hl">часов</div></div>
+        <div class="cd-sep">·</div>
+        <div class="cd-cell"><div class="cd-num" id="cd-m">00</div><div class="cd-lbl" id="cd-ml">минут</div></div>
+        <div class="cd-sep">·</div>
+        <div class="cd-cell"><div class="cd-num" id="cd-s">00</div><div class="cd-lbl" id="cd-sl">секунд</div></div>
+      </div>
+      <div class="cd-done hidden" id="cd-done"></div>
+      <div class="cal-actions">
+        <button type="button" class="btn btn--ghost btn--sm" id="ics-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4" stroke-linecap="round"/></svg>
+          Добавить в календарь</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ПРОГРАММА ======================= -->
+<section class="section section--tint" id="program">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Программа</div>
+      <h2 class="h-section">Наш день</h2>
+    </div>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<!-- ======================= ЛОКАЦИИ ======================= -->
+<section class="section" id="locations">
+  <div class="wrap">
+    <div class="section-head has-pose reveal">
+      <img class="pose pose--side pose--left reveal" src="pose-map.webp" width="420" height="880" alt="Ярослав с картой показывает дорогу" loading="lazy" decoding="async" onerror="this.remove()">
+      <div class="eyebrow">Локации</div>
+      <h2 class="h-section">Где мы встретимся</h2>
+    </div>
+    <div class="cards" id="locations-list"></div>
+  </div>
+</section>
+
+<!-- ======================= АНКЕТА ======================= -->
+<section class="section section--tint" id="rsvp">
+  <div class="wrap narrow">
+    <div class="section-head has-pose reveal">
+      <img class="pose pose--side pose--right reveal" src="pose-notes.webp" width="420" height="811" alt="Екатерина с блокнотом ждёт ответа" loading="lazy" decoding="async" onerror="this.remove()">
+      <div class="eyebrow">Анкета гостя</div>
+      <h2 class="h-section">Ждём ваш ответ</h2>
+      <p class="muted" style="margin:18px auto 0;max-width:480px">Заполните, пожалуйста, анкету<span class="rsvp-deadline" id="rsvp-deadline"></span>, чтобы мы сделали праздник уютным для каждого.</p>
+    </div>
+
+    <form class="form reveal" id="rsvp-form" novalidate>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div>
+        <label class="field-label" for="f-name">Имя и фамилия *</label>
+        <input class="input" id="f-name" name="name" type="text" required autocomplete="name" placeholder="Например, Анна Смирнова">
+      </div>
+
+      <fieldset style="border:0;margin:0;padding:0">
+        <legend class="field-label">Сможете ли вы прийти? *</legend>
+        <div class="choices choices--2">
+          <label class="choice"><input type="radio" name="attendance" value="Да, с радостью" required><span>Да, с радостью буду</span></label>
+          <label class="choice"><input type="radio" name="attendance" value="Не смогу"><span>К сожалению, не смогу</span></label>
+        </div>
+      </fieldset>
+
+      <div id="attending-fields" class="hidden" style="display:grid;gap:28px">
+        <fieldset style="border:0;margin:0;padding:0">
+          <legend class="field-label">Вы придёте…</legend>
+          <div class="choices choices--2">
+            <label class="choice"><input type="radio" name="company" value="Один / одна" checked><span>Один / одна</span></label>
+            <label class="choice"><input type="radio" name="company" value="С парой / семьёй"><span>С парой / семьёй</span></label>
+          </div>
+          <div id="partner-wrap" class="hidden reveal-field guests">
+            <div class="guests-row">
+              <label for="f-guests">Сколько человек, включая вас</label>
+              <div class="stepper"><button type="button" data-step="-1" data-for="f-guests" aria-label="Меньше гостей">−</button><input id="f-guests" name="guests" type="number" inputmode="numeric" min="2" max="10" value="2"><button type="button" data-step="1" data-for="f-guests" aria-label="Больше гостей">+</button></div>
+            </div>
+            <div class="guests-row">
+              <label for="f-kids">Из них детей</label>
+              <div class="stepper"><button type="button" data-step="-1" data-for="f-kids" aria-label="Меньше детей">−</button><input id="f-kids" name="kids" type="number" inputmode="numeric" min="0" max="9" value="0"><button type="button" data-step="1" data-for="f-kids" aria-label="Больше детей">+</button></div>
+            </div>
+            <label class="field-label" for="f-partner">Имена спутников</label>
+            <input class="input" id="f-partner" name="partner" type="text" placeholder="Иван, Маша (5 лет)">
+          </div>
+        </fieldset>
+
+        <fieldset style="border:0;margin:0;padding:0" id="drinks-fieldset">
+          <legend class="field-label">Что предпочитаете из напитков?</legend>
+          <div class="chips" id="drinks-list"></div>
+          <div id="drink-other-wrap" class="hidden reveal-field">
+            <input class="input" name="drink_other" type="text" placeholder="Напишите, что вы предпочитаете">
+          </div>
+        </fieldset>
+      </div>
+
+      <div>
+        <label class="field-label" for="f-comment">Пожелания, аллергии, вопросы</label>
+        <textarea class="textarea" id="f-comment" name="comment" placeholder="Необязательно"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--solid" id="submit-btn" style="width:100%">Отправить ответ</button>
+      <p class="form-note hidden" id="form-error" role="alert"></p>
+    </form>
+
+    <div class="thanks hidden" id="thanks" aria-live="polite">
+      <!-- Мультяшная пара появляется на месте анкеты после ответа: весёлая, или грустная, если гость ответил «Не смогу». -->
+      <div class="finale-couple" id="finale-couple">
+        <div class="fc-petals" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <video class="fc-happy" src="couple-dance.mp4" poster="couple-dance.jpg" width="544" height="720" muted loop playsinline preload="none" aria-label="Ярослав и Екатерина танцуют вальс"></video>
+        <img class="fc-sad" src="couple-sad.webp" width="760" height="974" alt="Ярослав и Екатерина грустно машут гостям">
+      </div>
+      <div class="script" id="thanks-title">Спасибо!</div>
+      <p id="thanks-text"></p>
+      <button type="button" class="btn btn--ghost btn--sm" id="edit-answer">Изменить ответ</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="divider"><svg viewBox="0 0 30 30" fill="none"><path d="M15 26C15 18 12 10 4 6c1 8 5 14 11 20Zm0 0c0-8 3-16 11-20-1 8-5 14-11 20Z" fill="currentColor" opacity=".7"/></svg></div>
+  <div class="script" data-bind="namesInline">Ярослав и Екатерина</div>
+  <p data-bind="motto">Там, где любовь</p>
+</footer>
+
+<a href="#rsvp" class="btn btn--solid fab" id="fab">Ответить</a>
+
+<script>
+/* ==========================================================================
+   ✏️  CONFIG — ВСЁ, ЧТО НУЖНО ЗАМЕНИТЬ, НАХОДИТСЯ ЗДЕСЬ.
+   Остальной код трогать не нужно. После правок не забудьте <title> и og:-теги
+   в самом верху файла (их читают мессенджеры для превью ссылки).
+   ========================================================================== */
+const CONFIG = {
+  partner1: "Ярослав",
+  partner2: "Екатерина",
+  city: "Город",
+
+  // Дата и время начала с часовым поясом. Алматы/Казахстан = +05:00.
+  // С поясом таймер покажет верное время и гостям из других стран.
+  start: "2027-08-21T14:30:00+05:00",
+  end:   "2027-08-21T23:00:00+05:00",
+  timeZoneLabel: "Asia/Almaty",          // для отображения времени и дня недели
+
+  photo: "photo.jpg",                    // положите фото рядом с index.html; "" — показать заглушку
+
+  motto: "Там, где любовь",              // девиз: над ромашкой и в подвале; "" — скрыть
+
+  greeting: "Дорогие родные и друзья!",
+  letter: [
+    "Мы решили стать семьёй и очень хотим, чтобы в этот день рядом были самые близкие люди.",
+    "Будем счастливы разделить с вами радость, тёплые слова и целый вечер праздника."
+  ],
+
+  // icon — значок в кружке: meet, rings, glasses, moon, camera, car, cake, music ("" — просто точка).
+  program: [
+    { time: "14:30", title: "Сбор гостей", text: "Объятия, тёплые встречи и первые фото.",     icon: "meet" },
+    { time: "15:10", title: "Церемония",   text: "Самые важные слова и начало нашей истории.", icon: "rings" },
+    { time: "18:00", title: "Банкет",      text: "Ужин, тосты, смех и танцы.",                 icon: "glasses" },
+    { time: "23:00", title: "Завершение",  text: "Тёплые прощания и лучшие воспоминания.",     icon: "moon" }
+  ],
+
+  // Ссылки на карты: вставьте «Поделиться» из 2ГИС / Яндекс Карт / Google Maps.
+  // Пустая строка — кнопка не показывается.
+  locations: [
+    { tag: "Церемония", name: "Название площадки", address: "Адрес площадки",
+      note: "", maps: { "2ГИС": "", "Яндекс Карты": "", "Google Maps": "" } },
+    { tag: "Банкет",    name: "Название ресторана", address: "Адрес ресторана",
+      note: "Около 30 минут на такси от места церемонии.", maps: { "2ГИС": "", "Яндекс Карты": "", "Google Maps": "" } }
+  ],
+
+
+  rsvpDeadline: "2027-07-01",            // "" — не показывать
+  drinks: ["Белое вино", "Красное вино", "Игристое", "Крепкие напитки", "Безалкогольные", "Свой вариант"],
+
+  // URL развёрнутого Google Apps Script (инструкция в конце файла). "" — демо-режим без отправки.
+  rsvpEndpoint: ""
+};
+/* =========================== конец CONFIG =========================== */
+
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const el = (tag, attrs = {}, html = "") => { const e = document.createElement(tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (html) e.innerHTML = html; return e; };
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  const plural = (n, [one, few, many]) => { const m10 = n % 10, m100 = n % 100; return m10 === 1 && m100 !== 11 ? one : m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? few : many; };
+
+  const C = CONFIG, start = new Date(C.start), end = new Date(C.end), tz = C.timeZoneLabel;
+  const fmt = (o) => new Intl.DateTimeFormat("ru-RU", { timeZone: tz, ...o }).format(start);
+  const pad = n => String(n).padStart(2, "0");
+  const dd = fmt({ day: "2-digit" }), mm = fmt({ month: "2-digit" }), yyyy = fmt({ year: "numeric" });
+
+  /* ---------- текстовые привязки ---------- */
+  const bind = {
+    monogram: `${C.partner1[0]} & ${C.partner2[0]}`,
+    namesInline: `${C.partner1} и ${C.partner2}`,
+    dateShort: `${dd} · ${mm} · ${yyyy}`,
+    dateLong: fmt({ day: "numeric", month: "long", year: "numeric" }).replace(" г.", ""),
+    dateNumeric: `${dd}.${mm}.${yyyy.slice(2)}`,
+    weekday: fmt({ weekday: "long" }),
+    timeStart: fmt({ hour: "2-digit", minute: "2-digit" }),
+    motto: C.motto || "",
+    greeting: C.greeting,
+    signature: `С любовью,\n${C.partner1} и\u00A0${C.partner2}`,
+    city: C.city
+  };
+  document.querySelectorAll("[data-bind]").forEach(n => { const v = bind[n.dataset.bind]; if (v != null) n.textContent = v; });
+  $('[data-bind-html="namesDisplay"]').innerHTML = `${esc(C.partner1)} <span class="amp">&amp;</span> ${esc(C.partner2)}`;
+  $("#letter-body").innerHTML = C.letter.map(p => `<p>${esc(p)}</p>`).join("");
+
+  /* ---------- фото ---------- */
+  const slot = $("#photo-slot");
+  const placeholder = () => { slot.innerHTML = `<div class="arch-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></svg>Здесь будет<br>ваше фото</div>`; };
+  if (C.photo) { const img = el("img", { src: C.photo, alt: bind.namesInline, loading: "lazy" }); img.onerror = placeholder; slot.appendChild(img); } else placeholder();
+
+  /* ---------- программа ---------- */
+  const tlIcons = {
+    meet:    '<path d="M4 26c0-4.4 3.1-8 7-8s7 3.6 7 8"/><circle cx="11" cy="10" r="4"/><circle cx="21.5" cy="11" r="3.5"/><path d="M16.5 19.6c1.2-1.2 3-2.1 5-2.1 3.6 0 6.5 3.2 6.5 7.5"/>',
+    rings:   '<circle cx="12" cy="19" r="7"/><circle cx="20" cy="19" r="7"/><path d="M9.5 9l2.5-3h3l2.5 3-4 3.5z"/>',
+    glasses: '<path d="M7 5h7l-.6 7a2.9 2.9 0 0 1-5.8 0z" transform="rotate(-12 10.5 12)"/><path d="M18 5h7l-.6 7a2.9 2.9 0 0 1-5.8 0z" transform="rotate(12 21.5 12)"/><path d="M11.5 15.5l-1.5 10M8 26h5M20.5 15.5l1.5 10M19 26h5M15 4.5l1-2M17.5 5l1.5-1.5M13 5l-1-1.5"/>',
+    moon:    '<path d="M22 21.5A9.5 9.5 0 0 1 13.5 7a9.5 9.5 0 1 0 12 12.5 9.4 9.4 0 0 1-3.5 2z"/><path d="M23 5v4M21 7h4M27 11.5v2.5M25.8 12.8h2.5"/>',
+    camera:  '<rect x="4" y="10" width="24" height="16" rx="3"/><path d="M11 10l2-3h6l2 3"/><circle cx="16" cy="18" r="4.5"/>',
+    car:     '<path d="M5 21H4v-5l3.5-6h17l3.5 6v5h-1M11 21h10M8 16h16"/><circle cx="8" cy="21" r="2.5"/><circle cx="24" cy="21" r="2.5"/>',
+    cake:    '<path d="M6 27h20M7 27v-8h18v8M9 19v-5h14v5M16 14v-4"/><path d="M16 10c-1.2-1-1.2-2.6 0-4 1.2 1.4 1.2 3 0 4z"/>',
+    music:   '<path d="M12 24V8l14-3v16"/><circle cx="9" cy="24" r="3"/><circle cx="23" cy="21" r="3"/>'
+  };
+  $("#timeline").innerHTML = C.program.map(p => {
+    const ic = tlIcons[p.icon];
+    return `<li class="tl-item reveal"><div class="tl-time">${esc(p.time)}</div>
+    <span class="tl-dot">${ic ? `<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg>` : ""}</span>
+    <div class="tl-body"><h3>${esc(p.title)}</h3>${p.text ? `<p>${esc(p.text)}</p>` : ""}</div></li>`;
+  }).join("");
+
+  /* ---------- локации ---------- */
+  const pin = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>`;
+  $("#locations-list").innerHTML = C.locations.map((l, i) => {
+    const maps = Object.entries(l.maps || {}).filter(([, u]) => u);
+    return `<article class="card reveal"><span class="loc-num">${i + 1}</span>
+      <span class="loc-tag">${esc(l.tag)}</span>
+      <h3>${esc(l.name)}</h3>
+      <p class="loc-addr">${pin}<span>${esc(l.address)}</span></p>
+      ${l.note ? `<p class="loc-note">${esc(l.note)}</p>` : ""}
+      ${maps.length ? `<div class="loc-maps">${maps.map(([n, u]) => `<a class="btn btn--ghost btn--sm" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div>`
+                    : `<div class="loc-maps-empty">Ссылка на карту появится позже</div>`}
+    </article>`;
+  }).join("");
+
+
+  /* ---------- навигация и плавающая кнопка ---------- */
+  const nav = $("#nav"), fab = $("#fab"), rsvp = $("#rsvp");
+  let rsvpVisible = false;
+  const onScroll = () => {
+    nav.classList.toggle("is-scrolled", scrollY > 30);
+    fab.classList.toggle("show", scrollY > innerHeight * .9 && !rsvpVisible);
+  };
+  new IntersectionObserver(([e]) => { rsvpVisible = e.isIntersecting; onScroll(); }, { threshold: .05 }).observe(rsvp);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  /* ---------- появление при скролле ---------- */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal").forEach(n => io.observe(n));
+
+  /* ---------- таймер ---------- */
+  const cd = { d: $("#cd-d"), h: $("#cd-h"), m: $("#cd-m"), s: $("#cd-s"), dl: $("#cd-dl"), hl: $("#cd-hl"), ml: $("#cd-ml"), sl: $("#cd-sl") };
+  const tick = () => {
+    const diff = start - Date.now();
+    if (diff <= 0) {
+      $("#countdown").classList.add("hidden");
+      const done = $("#cd-done"); done.classList.remove("hidden");
+      done.textContent = Date.now() < end ? "Праздник уже начался!" : "Спасибо, что были с нами 💛";
+      $(".countdown-card .eyebrow").classList.add("hidden");
+      return clearInterval(timer);
+    }
+    const d = Math.floor(diff / 864e5), h = Math.floor(diff / 36e5) % 24, m = Math.floor(diff / 6e4) % 60, s = Math.floor(diff / 1e3) % 60;
+    cd.d.textContent = pad(d); cd.h.textContent = pad(h); cd.m.textContent = pad(m); cd.s.textContent = pad(s);
+    cd.dl.textContent = plural(d, ["день", "дня", "дней"]); cd.hl.textContent = plural(h, ["час", "часа", "часов"]);
+    cd.ml.textContent = plural(m, ["минута", "минуты", "минут"]); cd.sl.textContent = plural(s, ["секунда", "секунды", "секунд"]);
+  };
+  const timer = setInterval(tick, 1000); tick();
+
+  /* ---------- календарь ---------- */
+  const utc = d => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const evTitle = `Свадьба: ${bind.namesInline}`;
+  const evLoc = C.locations[0] ? `${C.locations[0].name}, ${C.locations[0].address}` : C.city;
+  const evDesc = `Приглашение: ${location.href.split("#")[0]}`;
+  const gcalUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+    `&text=${encodeURIComponent(evTitle)}&dates=${utc(start)}/${utc(end)}&location=${encodeURIComponent(evLoc)}&details=${encodeURIComponent(evDesc)}`;
+  // одна кнопка: на iPhone, iPad и Mac — готовый файл wedding.ics для Календаря Apple, на остальных — Google Календарь.
+  // Файл лежит рядом с сайтом: обычная ссылка открывается и во встроенном браузере Telegram/WhatsApp,
+  // в отличие от файла, собранного в браузере. После правки даты или площадок: node tools/make-ics.mjs
+  const isApple = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
+  $("#ics-btn").addEventListener("click", () => {
+    if (!isApple) return void window.open(gcalUrl, "_blank", "noopener");
+    location.href = new URL("wedding.ics", location.href).href;
+  });
+
+  /* ---------- ромашка ----------
+     Лепестков всегда нечётное число, и счёт идёт с того лепестка, который гость сорвал первым:
+     1-й «любит», 2-й «не любит» … последний сорванный всегда «любит». */
+  const SVGNS = "http://www.w3.org/2000/svg", CX = 180, CY = 180, CR = 31;
+  const PETAL_OPTIONS = [7];
+  const petalsG = $("#petals"), sepalsG = $("#sepals"), svg = $("#daisy-svg"),
+        status = $("#daisy-status"), counter = $("#petal-counter"), result = $("#daisy-result"), confetti = $("#confetti"), skipLink = $(".skip-link");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const svgEl = (tag, attrs) => { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+
+  // серединка: трубчатые цветки по спирали, по краю раскрытые и ярче, в центре бутоны
+  const dots = $("#center-dots");
+  for (let i = 0, n = 260; i < n; i++) {
+    const t = Math.sqrt(i / n), r = 1 + t * (CR - 2.2), a = i * 2.39996;
+    const x = CX + r * Math.cos(a), y = CY + r * Math.sin(a), outer = t > .6;
+    dots.appendChild(svgEl("circle", { cx: x.toFixed(2), cy: y.toFixed(2), r: outer ? "1.45" : "1.05",
+      fill: outer ? (i % 3 ? "#D4870E" : "#F0B52E") : (i % 2 ? "#CFC34A" : "#B9AE38"), opacity: ".9" }));
+    if (outer && i % 2) dots.appendChild(svgEl("circle", { cx: (x - .35).toFixed(2), cy: (y - .45).toFixed(2), r: ".45", fill: "#FFF0A0", opacity: ".85" }));
+  }
+
+  // лепесток нивяника: узкое основание, расширяется к концу, тупой кончик с 2–3 зубчиками
+  function petalPath(L, w, b, teeth) {
+    const by = CY - CR + 6, ty = CY - L, h = w / 2, len = by - ty, f = n => n.toFixed(2);
+    let d = `M${CX - 1.6} ${by}C${f(CX - h * .55 + b * .3)} ${f(by - len * .18)} ${f(CX - h * 1.02 + b * .7)} ${f(by - len * .55)} ${f(CX - h + b)} ${f(ty + h * .9)}`;
+    d += teeth === 3
+      ? `Q${f(CX - h * .95 + b)} ${ty + 1} ${f(CX - h * .5 + b)} ${ty + 1.6}Q${f(CX - h * .28 + b)} ${ty + 4.2} ${f(CX - h * .05 + b)} ${ty + 1}` +
+        `Q${f(CX + h * .2 + b)} ${ty + 4} ${f(CX + h * .48 + b)} ${ty + 1.4}Q${f(CX + h * .95 + b)} ${ty + 1} ${f(CX + h + b)} ${f(ty + h * .9)}`
+      : `Q${f(CX - h * .9 + b)} ${ty} ${f(CX - h * .2 + b)} ${ty + .8}Q${f(CX + b)} ${ty + 3.6} ${f(CX + h * .2 + b)} ${ty + .8}Q${f(CX + h * .9 + b)} ${ty} ${f(CX + h + b)} ${f(ty + h * .9)}`;
+    d += `C${f(CX + h * 1.02 + b * .7)} ${f(by - len * .55)} ${f(CX + h * .55 + b * .3)} ${f(by - len * .18)} ${CX + 1.6} ${by}Z`;
+    return { d, by, ty };
+  }
+
+  const celebrate = () => {
+    if (reduce) return;
+    confetti.innerHTML = "";
+    const sym = ["💛", "🌼", "✨", "🤍", "🍋"];
+    for (let i = 0; i < 26; i++) {
+      const s = el("span", { class: "confetti" }); s.textContent = sym[i % sym.length];
+      s.style.left = (8 + Math.random() * 84) + "%"; s.style.bottom = (18 + Math.random() * 30) + "%";
+      s.style.animationDelay = Math.random() * .5 + "s";
+      s.style.setProperty("--dx", (Math.random() - .5) * 120 + "px"); s.style.setProperty("--rot", (Math.random() - .5) * 100 + "deg");
+      confetti.appendChild(s);
+    }
+    setTimeout(() => confetti.innerHTML = "", 3300);
+  };
+
+  let total = 15, plucked = 0, done = false, petals = [];
+  const setStatus = (cls, txt) => status.innerHTML = `<span class="${cls}">${txt}</span>`;
+  const leftText = n => `Осталось ${n} ${plural(n, ["лепесток", "лепестка", "лепестков"])}`;
+
+  function regrow() {
+    petals.forEach((p, k) => {
+      p.g.getAnimations().forEach(a => a.cancel());
+      p.g.classList.remove("plucked");
+      p.g.removeAttribute("tabindex");
+      if (!reduce) p.g.animate([{ transform: `rotate(${p.angle}deg) scale(.15)`, opacity: 0 }, { transform: `rotate(${p.angle}deg) scale(1)`, opacity: 1 }],
+        { duration: 700, delay: k * 45, easing: "cubic-bezier(.34,1.56,.64,1)", fill: "backwards" });
+    });
+  }
+
+  function pluck(p) {
+    if (done) return celebrate();
+    if (p.g.classList.contains("plucked")) return;
+    petalsG.querySelector(".hint")?.classList.remove("hint");
+    plucked++;
+    p.g.classList.add("plucked"); p.g.removeAttribute("tabindex");
+    const rad = p.angle * Math.PI / 180, ox = Math.sin(rad) * 22, oy = -Math.cos(rad) * 22;
+    const drift = rnd(-70, 70), spin = rnd(-160, 160);
+    p.g.animate([
+      { transform: `translate(0px,0px) rotate(${p.angle}deg)`, opacity: 1 },
+      { transform: `translate(${ox}px,${oy}px) rotate(${p.angle + spin * .1}deg)`, opacity: 1, offset: .18 },
+      { transform: `translate(${ox + drift * .6}px,${oy + 120}px) rotate(${p.angle + spin * .6}deg)`, opacity: .9, offset: .6 },
+      { transform: `translate(${ox + drift}px,${oy + 250}px) rotate(${p.angle + spin}deg)`, opacity: 0 }
+    ], { duration: reduce ? 1 : 750, easing: "cubic-bezier(.45,.05,.7,1)", fill: "forwards" });
+
+    const left = total - plucked;
+    if (left > 0) {
+      plucked % 2 ? setStatus("loves", "Любит… 🌼") : setStatus("not", "Не любит…");
+      counter.textContent = leftText(left);
+    } else {
+      done = true; svg.classList.add("done");
+      setStatus("final", "Любит! 💛");
+      counter.textContent = "Иначе и быть не могло";
+      result.classList.remove("hidden"); skipLink?.classList.add("hidden");
+      celebrate();
+      setTimeout(regrow, reduce ? 0 : 700);
+    }
+  }
+
+  function build() {
+    petalsG.innerHTML = ""; sepalsG.innerHTML = ""; plucked = 0; done = false; petals = [];
+    svg.classList.remove("done"); result.classList.add("hidden"); skipLink?.classList.remove("hidden");
+    total = PETAL_OPTIONS[Math.floor(Math.random() * PETAL_OPTIONS.length)];
+    setStatus("loves", "Сорвите любой лепесток…");
+    counter.textContent = leftText(total);
+    const step = 360 / total, base = rnd(0, step), half = step / 2;
+
+    for (let i = 0; i < total * 2; i++) {       // зелёная обёртка соцветия под лепестками
+      sepalsG.appendChild(svgEl("path", { d: `M${CX - 5} ${CY - CR + 6}Q${CX - 2} ${CY - CR - 9} ${CX} ${CY - CR - 11}Q${CX + 2} ${CY - CR - 9} ${CX + 5} ${CY - CR + 6}Z`,
+        fill: "#5E7F51", transform: `rotate(${(base + i * half).toFixed(2)} ${CX} ${CY})` }));
+    }
+    // лепестки лежат внахлёст в два яруса: каждый второй чуть ниже и в тени соседей
+    const specs = Array.from({ length: total }, (_, i) => ({ i, back: i % 2 === 1 && i !== total - 1 }));
+    [...specs.filter(s => s.back), ...specs.filter(s => !s.back)].forEach(({ i, back }) => {
+      const angle = base + i * step + rnd(-3.5, 3.5), L = rnd(116, 138) - (back ? 4 : 0),
+            w = rnd(38, 43) * (11 / total) ** .4, bend = rnd(-3, 3), teeth = Math.random() < .6 ? 3 : 2;
+      const g = svgEl("g", { class: "daisy-petal" + (i === 0 ? " hint" : ""), role: "button", tabindex: "0", "aria-label": "Сорвать лепесток" });
+      g.style.transform = `rotate(${angle}deg)`;
+      const hr = (half - .6) * Math.PI / 180, R = L + 8, r0 = CR - 2;
+      const hit = svgEl("path", { d: `M${CX + r0 * Math.sin(-hr)} ${CY - r0 * Math.cos(hr)}L${CX + R * Math.sin(-hr)} ${CY - R * Math.cos(hr)}L${CX + R * Math.sin(hr)} ${CY - R * Math.cos(hr)}L${CX + r0 * Math.sin(hr)} ${CY - r0 * Math.cos(hr)}Z`, fill: "transparent" });
+      const body = svgEl("g", { class: "pbody", filter: "url(#ps)" });
+      const { d, by, ty } = petalPath(L, w, bend, teeth);
+      body.appendChild(svgEl("path", { d, fill: back ? "url(#dpb)" : "url(#dpf)", stroke: "#D8D3BF", "stroke-width": ".5" }));
+      body.appendChild(svgEl("path", { d, fill: "url(#dvol)" }));   // изгиб лепестка: желобок посередине, блик и тень по краям
+      body.appendChild(svgEl("path", { d, fill: "url(#dtip)" }));   // зелень у основания и чуть загнутый кончик
+      [-.34, -.13, .13, .34].forEach(k => body.appendChild(svgEl("path", {
+        d: `M${CX + k * w * .2} ${by - 8}Q${CX + k * w * .55 + bend * .5} ${(by + ty) / 2} ${CX + k * w * .5 + bend * .9} ${ty + 12 + Math.abs(k) * 10}`,
+        stroke: "#A9A694", "stroke-width": ".45", fill: "none", opacity: ".35", "stroke-linecap": "round" })));
+      g.append(hit, body);
+      const p = { g, angle };
+      g.addEventListener("click", () => pluck(p));
+      g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pluck(p); } });
+      petals.push(p); petalsG.appendChild(g);
+    });
+  }
+  $("#daisy-reset").addEventListener("click", build);
+  build();
+
+  /* ---------- анкета ---------- */
+  const form = $("#rsvp-form"), btn = $("#submit-btn"), err = $("#form-error"), thanks = $("#thanks");
+  if (C.rsvpDeadline) {
+    const d = new Date(C.rsvpDeadline + "T12:00:00");
+    $("#rsvp-deadline").textContent = " до " + new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long" }).format(d);
+  } else $("#rsvp-deadline").remove();
+
+  $("#drinks-list").innerHTML = C.drinks.map((d, i) =>
+    `<label class="choice"><input type="checkbox" name="drinks" value="${esc(d)}" ${i === C.drinks.length - 1 && /свой/i.test(d) ? 'id="drink-other"' : ""}><span>${esc(d)}</span></label>`).join("");
+  if (!C.drinks.length) $("#drinks-fieldset").remove();
+
+  const attending = $("#attending-fields"), partnerWrap = $("#partner-wrap"), otherWrap = $("#drink-other-wrap");
+  form.addEventListener("change", e => {
+    const t = e.target;
+    if (t.name === "attendance") attending.classList.toggle("hidden", t.value === "Не смогу");
+    if (t.name === "company") partnerWrap.classList.toggle("hidden", t.value !== "С парой / семьёй");
+    if (t.id === "drink-other") otherWrap.classList.toggle("hidden", !t.checked);
+    if (t.name === "guests" || t.name === "kids") syncGuests();
+  });
+
+  // счётчик гостей: всего 2–10, детей не больше, чем всего минус сам гость
+  const gIn = $("#f-guests"), kIn = $("#f-kids");
+  const clampNum = (v, lo, hi) => Math.min(hi, Math.max(lo, parseInt(v, 10) || lo));
+  function syncGuests() {
+    gIn.value = clampNum(gIn.value, +gIn.min, +gIn.max);
+    kIn.max = gIn.value - 1;
+    kIn.value = clampNum(kIn.value, 0, +kIn.max);
+    form.querySelectorAll(".stepper button").forEach(b => {
+      const inp = $("#" + b.dataset.for);
+      b.disabled = b.dataset.step < 0 ? +inp.value <= +inp.min : +inp.value >= +inp.max;
+    });
+  }
+  form.querySelectorAll(".stepper button").forEach(b => b.addEventListener("click", () => {
+    const inp = $("#" + b.dataset.for); inp.value = +inp.value + +b.dataset.step; syncGuests();
+  }));
+  syncGuests();
+
+  const showError = msg => { err.textContent = msg; err.classList.remove("hidden"); };
+  form.addEventListener("submit", async e => {
+    e.preventDefault(); err.classList.add("hidden");
+    const fd = new FormData(form);
+    if (fd.get("website")) return;                        // бот
+    if (!fd.get("name")?.trim()) { $("#f-name").focus(); return showError("Пожалуйста, укажите имя."); }
+    if (!fd.get("attendance")) return showError("Пожалуйста, отметьте, сможете ли вы прийти.");
+    const yes = fd.get("attendance") !== "Не смогу";
+    const payload = {
+      name: fd.get("name").trim(), attendance: fd.get("attendance"),
+      company: yes ? fd.get("company") : "", partner: yes ? (fd.get("partner") || "") : "",
+      guests: !yes ? 0 : fd.get("company") === "С парой / семьёй" ? clampNum(fd.get("guests"), 2, 10) : 1,
+      kids: yes && fd.get("company") === "С парой / семьёй" ? clampNum(fd.get("kids"), 0, 9) : 0,
+      drinks: yes ? fd.getAll("drinks").join(", ") : "", drink_other: yes ? (fd.get("drink_other") || "") : "",
+      comment: fd.get("comment") || "", sent_at: new Date().toISOString()
+    };
+    btn.disabled = true; btn.textContent = "Отправляем…";
+    try {
+      if (C.rsvpEndpoint) {
+        // text/plain — «простой» запрос без CORS-preflight; Apps Script читает e.postData.contents
+        await fetch(C.rsvpEndpoint, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) });
+      } else {
+        console.info("[RSVP демо-режим] ответ не отправлен:", payload);
+        await new Promise(r => setTimeout(r, 600));
+      }
+      $("#thanks-title").textContent = yes ? "Спасибо!" : "Спасибо, что ответили";
+      $("#thanks-text").textContent = yes ? "Ваш ответ записан. Очень ждём встречи!" : "Нам будет вас не хватать. Обнимаем!";
+      form.classList.add("hidden"); thanks.classList.remove("hidden");
+      try { localStorage.setItem("rsvp-sent", payload.name); } catch (_) {}
+      try { localStorage.setItem("rsvp-attendance", payload.attendance); } catch (_) {}
+      if (window.updateFinale) window.updateFinale();
+      thanks.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    } catch (_) {
+      showError("Не удалось отправить ответ. Проверьте интернет и попробуйте ещё раз.");
+    } finally { btn.disabled = false; btn.textContent = "Отправить ответ"; }
+  });
+  $("#edit-answer").addEventListener("click", () => { thanks.classList.add("hidden"); form.classList.remove("hidden"); });
+})();
+
+/* ---------- Финал: весёлая пара или грустная, если гость ответил «Не смогу» ---------- */
+(function () {
+  const box = document.getElementById("finale-couple");
+  if (!box) return;
+  window.updateFinale = function () {
+    let no = false;
+    try { no = localStorage.getItem("rsvp-attendance") === "Не смогу"; } catch (_) {}
+    // картинки грузим заранее, чтобы пара появилась сразу после отправки
+    box.querySelectorAll("img").forEach(i => { i.loading = "eager"; });
+    box.classList.toggle("is-sad", no);
+    const v = box.querySelector("video");
+    // видео играет, только когда финал на экране: пока анкета не отправлена, он скрыт
+    const shown = !box.closest(".hidden");
+    if (v) { if (no || !shown) v.pause(); else { v.preload = "auto"; v.play().catch(() => {}); } }
+  };
+  window.updateFinale();
+  // вальс (0,5 МБ) начинаем подгружать, только когда гость дошёл до анкеты
+  const v = box.querySelector("video"), rsvp = document.getElementById("rsvp");
+  if (v && rsvp && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => {
+      if (es.some(e => e.isIntersecting)) { v.preload = "auto"; v.load(); io.disconnect(); window.updateFinale(); }
+    }, { rootMargin: "400px 0px" });
+    io.observe(rsvp);
+  } else if (v) { v.preload = "auto"; }
+})();
+
+/* ==========================================================================
+   📋 КАК СОБИРАТЬ ОТВЕТЫ В GOOGLE ТАБЛИЦУ (бесплатно, 5 минут)
+   1. Создайте Google Таблицу → Расширения → Apps Script.
+   2. Вставьте код ниже, сохраните.
+   3. Начать развёртывание → Новое развёртывание → тип «Веб-приложение»,
+      «Запуск от имени»: Я, «Доступ»: Все. Скопируйте URL (…/exec).
+   4. Вставьте URL в CONFIG.rsvpEndpoint.
+
+   function doPost(e) {
+     const sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+     const d = JSON.parse(e.postData.contents);
+     const cols = ["sent_at","name","attendance","guests","kids","company","partner","drinks","drink_other","comment"];
+     if (sh.getLastRow() === 0) sh.appendRow(cols);
+     sh.appendRow(cols.map(k => d[k] ?? ""));
+     return ContentService.createTextOutput("ok");
+   }
+   ========================================================================== */
+</script>
+</body>
+</html>
