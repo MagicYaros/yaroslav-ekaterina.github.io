@@ -297,7 +297,7 @@ a{color:inherit}
 .finale-couple .fc-sad,.finale-couple .fc-cap-sad{display:none}
 .finale-couple.is-sad .fc-happy,.finale-couple.is-sad .fc-cap-happy,.finale-couple.is-sad .fc-petals{display:none}
 .finale-couple.is-sad .fc-sad,.finale-couple.is-sad .fc-cap-sad{display:block}
-.finale-couple img{display:block;width:92%;margin:0 auto;height:auto;transform-origin:50% 100%;animation:fc-sway 3.8s ease-in-out infinite}
+.finale-couple img{display:block;width:92%;margin:0 auto;height:auto;transform-origin:50% 100%;animation:fc-sway 4.5s ease-in-out infinite}
 /* танец: белый фон ролика растворяется в фоне секции (multiply на подложке того же цвета) */
 .finale-couple{background:var(--paper-2);isolation:isolate}
 .finale-couple video{display:block;width:100%;height:auto;mix-blend-mode:multiply}
@@ -310,7 +310,7 @@ a{color:inherit}
 .fc-petals span:nth-child(4){left:58%;animation-delay:1.6s;width:13px;height:13px}
 .fc-petals span:nth-child(5){left:76%;animation-delay:4.7s}
 .fc-petals span:nth-child(6){left:90%;animation-delay:7.4s;width:13px;height:13px}
-@keyframes fc-sway{0%,100%{transform:rotate(-.9deg) translateY(0)}50%{transform:rotate(.9deg) translateY(-6px)}}
+@keyframes fc-sway{0%,100%{transform:rotate(-.5deg) translateY(0)}50%{transform:rotate(.5deg) translateY(-3px)}}
 @keyframes fc-fall{0%{opacity:0;transform:translate(0,0) rotate(0)}10%{opacity:.95}85%{opacity:.9}100%{opacity:0;transform:translate(26px,440px) rotate(320deg)}}
 
 /* ---------- Фигурки по пути: жених с конвертом, невеста с часиками ---------- */
@@ -333,13 +333,8 @@ a{color:inherit}
 @media (min-width:1000px){.pose--side{position:absolute;bottom:-40px;margin:0}.pose--left{left:0}.pose--right{right:-90px}}
 .pose--left.reveal{transform:translateX(-36px)}
 .pose.reveal.in{transform:none}
-.pose.in{transform-origin:50% 100%;animation:pose-sway 3.6s ease-in-out 1.2s infinite}
-.pose--groom.in{animation-duration:3.3s}
-.pose--bride.in{animation-duration:3.9s;animation-delay:1.6s}
-.pose--left.in{animation-duration:3.5s;animation-delay:1s}
-.pose--right.in{animation-duration:4.1s;animation-delay:1.4s}
-/* лёгкое покачивание с ноги на ногу: наклон от ступней и подъём */
-@keyframes pose-sway{0%,100%{translate:0 0;rotate:-1.3deg}25%{translate:0 -7px}50%{translate:0 -2px;rotate:1.3deg}75%{translate:0 -7px}}
+.pose.in{animation:pose-bob 4s ease-in-out 1.2s infinite}
+@keyframes pose-bob{50%{translate:0 -4px}}
 
 /* плавающая кнопка анкеты (мобильные) */
 .fab{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translate(-50%,140%);transition:transform .45s var(--ease);box-shadow:0 14px 30px -10px rgba(44,58,34,.55)}
