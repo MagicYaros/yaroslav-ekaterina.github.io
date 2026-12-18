@@ -15,8 +15,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ярослав и Екатерина · 21.08.2027">
 <meta property="og:description" content="Приглашаем вас на нашу свадьбу 💛 Ответьте, пожалуйста, на анкету">
-<meta property="og:image" content="https://magicyaros.github.io/yaroslav-ekaterina.github.io/og-image.jpg"><!-- картинка 1200×630, абсолютная ссылка -->
-<meta property="og:url" content="https://magicyaros.github.io/yaroslav-ekaterina.github.io/">
+<meta property="og:image" content="https://ВАШ-ДОМЕН/og-image.jpg"><!-- картинка 1200×630, абсолютная ссылка -->
+<meta property="og:url" content="https://ВАШ-ДОМЕН/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFFCF3">
 <meta name="robots" content="noindex, nofollow"><!-- приглашение не нужно в поисковиках -->
@@ -215,6 +215,20 @@ a{color:inherit}
 /* ---------- Программа ---------- */
 .timeline{list-style:none;margin:0 auto;padding:0;max-width:660px;position:relative}
 .timeline::before{content:"";position:absolute;left:126px;top:24px;bottom:24px;width:1px;background:linear-gradient(var(--sage-line),var(--sage),var(--sage-line))}
+/* бокалы с кольцами сбоку от «Наш день»: бесшовный цикл, фон растворяется в странице */
+#program{background:linear-gradient(180deg,var(--paper),var(--paper-2) 12%,var(--paper-2) 88%,transparent)}
+#program .wrap{position:relative}
+.clink{position:absolute;left:12px;top:-34px;display:block;height:clamp(118px,36vw,150px);width:auto;mix-blend-mode:multiply;pointer-events:none}
+#program .section-head{padding-left:clamp(84px,27vw,112px)}
+@media (min-width:600px){.clink{left:auto;right:calc(50% + 150px);top:-60px;height:190px}#program .section-head{padding-left:0}}
+@media (min-width:1000px){.clink{right:calc(50% + 170px);top:-96px;height:260px}#program .section-head{padding-left:0}}
+/* пузырьки шампанского поднимаются по линии программы */
+.tl-bubbles{position:absolute;left:126px;top:24px;bottom:24px;width:0;pointer-events:none}
+.tl-bubbles i{position:absolute;left:0;top:100%;width:var(--s);height:var(--s);margin-left:calc(var(--s) / -2);border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#fffbe6 0 22%,rgba(242,198,72,.55) 55%,rgba(214,160,30,.75) 100%);
+  box-shadow:0 0 0 .5px rgba(190,140,20,.35);opacity:0;animation:tl-rise var(--d) linear var(--w) infinite}
+@keyframes tl-rise{0%{top:100%;opacity:0;transform:translateX(0)}8%{opacity:.9}25%{transform:translateX(var(--x))}50%{transform:translateX(calc(var(--x) * -1))}75%{transform:translateX(var(--x))}92%{opacity:.8}100%{top:0;opacity:0;transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.tl-bubbles{display:none}}
 .tl-item{display:grid;grid-template-columns:92px 68px 1fr;align-items:start;padding:20px 0}
 .tl-time{font-family:var(--f-display);font-size:32px;line-height:1;text-align:right;font-weight:500;padding-top:8px;font-variant-numeric:lining-nums}
 .tl-dot{width:44px;height:44px;border-radius:50%;background:var(--lemon);border:4px solid var(--paper-2);box-shadow:0 0 0 1px var(--sage);color:var(--ink);padding:5px;justify-self:center;position:relative;z-index:1}
@@ -225,6 +239,7 @@ a{color:inherit}
 .tl-body p{margin:8px 0 0;color:var(--ink-soft);font-size:17px;line-height:1.55}
 @media (max-width:520px){
   .timeline::before{left:20px;top:22px;bottom:22px}
+  .tl-bubbles{left:20px;top:22px;bottom:22px}
   .tl-item{grid-template-columns:40px 1fr;grid-template-areas:"dot time" "dot body";column-gap:16px;row-gap:6px;padding:18px 0}
   .tl-dot{grid-area:dot;width:40px;height:40px;padding:4px;justify-self:start}
   .tl-dot:empty{margin:11px 0 0 11px}
@@ -520,6 +535,7 @@ a{color:inherit}
 <!-- ======================= ПРОГРАММА ======================= -->
 <section class="section section--tint" id="program">
   <div class="wrap">
+    <video class="clink reveal" id="clink-video" src="clink.mp4" poster="clink.jpg" width="400" height="510" muted loop playsinline preload="none" aria-hidden="true"></video>
     <div class="section-head reveal">
       <div class="eyebrow">Программа</div>
       <h2 class="h-section">Наш день</h2>
@@ -667,10 +683,10 @@ const CONFIG = {
   // Ссылки на карты: вставьте «Поделиться» из 2ГИС / Яндекс Карт / Google Maps.
   // Пустая строка — кнопка не показывается.
   locations: [
-    { tag: "Церемония", name: "Дворец бракосочетания", address: "Красный проспект, 68, Новосибирск",
-      note: "", maps: { "2ГИС": "https://2gis.ru/novosibirsk/geo/141265769334771?inv_by=ff3bfa9368894c1da6dbca830208e329&inv_ts=1797532811", "Яндекс Карты": "https://yandex.ru/maps/org/dvorets_brakosochetaniya/134847164822", "Google Maps": "https://maps.app.goo.gl/NRFrXgVFHPcwaVuK8" } },
-    { tag: "Банкет",    name: "Лесной ивент-клуб", address: "Старое шоссе, 144, Новосибирск",
-      note: "Около 30 минут на такси от места церемонии.", maps: { "2ГИС": "https://2gis.ru/novosibirsk/geo/70000001082421943?inv_by=ff3bfa9368894c1da6dbca830208e329&inv_ts=1797532910", "Яндекс Карты": "https://yandex.ru/maps/org/ivent_klub_lesnoy/82216721814", "Google Maps": "https://maps.app.goo.gl/cbmbAbRcgZ6F2jPa9" } }
+    { tag: "Церемония", name: "Название площадки", address: "Адрес площадки",
+      note: "", maps: { "2ГИС": "", "Яндекс Карты": "", "Google Maps": "" } },
+    { tag: "Банкет",    name: "Название ресторана", address: "Адрес ресторана",
+      note: "Около 30 минут на такси от места церемонии.", maps: { "2ГИС": "", "Яндекс Карты": "", "Google Maps": "" } }
   ],
 
 
@@ -678,7 +694,7 @@ const CONFIG = {
   drinks: ["Белое вино", "Красное вино", "Игристое", "Крепкие напитки", "Безалкогольные", "Свой вариант"],
 
   // URL развёрнутого Google Apps Script (инструкция в конце файла). "" — демо-режим без отправки.
-  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbz6AAWl6LG3PgpHaymhRytVnFO9-frKIej-lA9RBrKLP6bP9fBYAWlETpUNJhjuYcp2ZA/exec"
+  rsvpEndpoint: ""
 };
 /* =========================== конец CONFIG =========================== */
 
@@ -733,6 +749,14 @@ const CONFIG = {
     <span class="tl-dot">${ic ? `<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg>` : ""}</span>
     <div class="tl-body"><h3>${esc(p.title)}</h3>${p.text ? `<p>${esc(p.text)}</p>` : ""}</div></li>`;
   }).join("");
+  // пузырьки: разный размер, скорость и задержка, поэтому повтор незаметен
+  const bub = el("div", { class: "tl-bubbles", "aria-hidden": "true" });
+  for (let i = 0; i < 12; i++) {
+    const b = document.createElement("i"), d = 11 + Math.random() * 9;
+    b.style.cssText = `--s:${(4 + Math.random() * 5).toFixed(1)}px;--d:${d.toFixed(1)}s;--w:${(-Math.random() * d).toFixed(1)}s;--x:${(1.5 + Math.random() * 3).toFixed(1)}px`;
+    bub.appendChild(b);
+  }
+  $("#timeline").appendChild(bub);
 
   /* ---------- локации ---------- */
   const pin = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>`;
@@ -957,7 +981,7 @@ const CONFIG = {
     const yes = fd.get("attendance") !== "Не смогу";
     const payload = {
       name: fd.get("name").trim(), attendance: fd.get("attendance"),
-      company: yes ? fd.get("company") : "", partner: yes ? (fd.get("partner") || "") : "",
+      company: yes ? fd.get("company") : "", partner: yes && fd.get("company") === "С парой / семьёй" ? (fd.get("partner") || "") : "",
       guests: !yes ? 0 : fd.get("company") === "С парой / семьёй" ? clampNum(fd.get("guests"), 2, 10) : 1,
       kids: yes && fd.get("company") === "С парой / семьёй" ? clampNum(fd.get("kids"), 0, 9) : 0,
       drinks: yes ? fd.getAll("drinks").join(", ") : "", drink_other: yes ? (fd.get("drink_other") || "") : "",
@@ -984,6 +1008,16 @@ const CONFIG = {
     } finally { btn.disabled = false; btn.textContent = "Отправить ответ"; }
   });
   $("#edit-answer").addEventListener("click", () => { thanks.classList.add("hidden"); form.classList.remove("hidden"); });
+})();
+
+/* ---------- Бокалы у «Наш день»: играют только на экране ---------- */
+(function () {
+  const v = document.getElementById("clink-video");
+  if (!v || !("IntersectionObserver" in window)) return;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  new IntersectionObserver(([e]) => {
+    if (e.isIntersecting) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause();
+  }, { threshold: .25 }).observe(v);
 })();
 
 /* ---------- Финал: весёлая пара или грустная, если гость ответил «Не смогу» ---------- */
